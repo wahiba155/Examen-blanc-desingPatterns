@@ -1,6 +1,6 @@
 package org.moussaoui.model;
 
-import ma.enset.nn.activation.ActivationFunction;
+import org.moussaoui.activation.ActivationFunction;
 
 /** Couche de sortie. */
 public class OutputLayer extends AbstractLayer {

@@ -1,6 +1,6 @@
 package org.moussaoui.model;
 
-import ma.enset.nn.activation.Identity;
+import org.moussaoui.activation.Identity;
 
 /** Couche d'entrée : recopie le vecteur d'entrée (fonction Identity). */
 public class InputLayer extends AbstractLayer {

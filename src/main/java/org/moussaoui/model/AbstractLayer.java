@@ -1,6 +1,6 @@
 package org.moussaoui.model;
 
-import ma.enset.nn.activation.ActivationFunction;
+import org.moussaoui.activation.ActivationFunction;
 
 import java.util.ArrayList;
 import java.util.Collections;

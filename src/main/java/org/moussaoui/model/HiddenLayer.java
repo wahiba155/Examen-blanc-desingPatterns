@@ -1,6 +1,6 @@
 package org.moussaoui.model;
 
-import ma.enset.nn.activation.ActivationFunction;
+import org.moussaoui.activation.ActivationFunction;
 
 /** Couche cachée. */
 public class HiddenLayer extends AbstractLayer {
